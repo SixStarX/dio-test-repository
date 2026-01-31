@@ -1,0 +1,9 @@
+
+---
+
+## ✅ Próximos Upgrades
+- Testes unitários automatizados
+- Autenticação (API Key)
+- Rate limit
+- Deploy com Terraform ou Serverless Framework
+- OpenAPI / Swagger
